@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card Validity Checker</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="navbar">
+        <div class="logo">
+            Cardvaliditychecker
+        </div>
+
+        <a href="#validator" class="nav-btn">
+            Validate Card
+        </a>
+    </header>
+
+
+    <!-- HOW IT WORKS -->
+    <section class="how-it-works">
+
+        <div class="section-heading">
+            <h1>How it Works</h1>
+            <p>Three easy steps to validate any gift card in seconds.</p>
+        </div>
+
+        <div class="steps-container">
+
+            <div class="step-card">
+                <div class="step-number">1</div>
+                <h3>Select your card</h3>
+                <p>
+                    Choose your gift card brand from our
+                    list of supported retailers and services.
+                </p>
+            </div>
+
+            <div class="step-card">
+                <div class="step-number">2</div>
+                <h3>Enter card details</h3>
+                <p>
+                    Enter the details required for your
+                    card securely. Your data stays private.
+                </p>
+            </div>
+
+            <div class="step-card">
+                <div class="step-number">3</div>
+                <h3>Get Instant Result</h3>
+                <p>
+                    Receive your validation result in
+                    seconds. No account needed,
+                    completely free.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- VALIDATOR SECTION -->
+    <section class="validator-section" id="validator">
+
+        <div class="validator-container">
+
+            <!-- FORM -->
+            <div class="form-card">
+
+                <form>
+
+                    <div class="form-group">
+                        <label for="card">Card</label>
+
+                        <select id="card" required>
+                            <option value="">Select a card type...</option>
+                            <option>Apple Gift Card</option>
+                            <option>Amazon Gift Card</option>
+                            <option>Google Play Gift Card</option>
+                            <option>Steam Gift Card</option>
+                            <option>iTunes Gift Card</option>
+                        </select>
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="amount">Amount</label>
+                            <input
+                                type="number"
+                                id="amount"
+                                placeholder="e.g. 55"
+                                min="1"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="currency">Currency</label>
+
+                            <select id="currency">
+                                <option>USD · US card only</option>
+                                <option>GBP · UK card</option>
+                                <option>EUR · EU card</option>
+                                <option>CAD · Canadian card</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <button type="button" class="validate-btn">
+                        Validate
+                    </button>
+
+                    <p class="demo-note">
+                        Demo interface only. No gift card PINs or redemption codes are collected.
+                    </p>
+
+                </form>
+
+            </div>
+
+
+            <!-- TEXT CONTENT -->
+            <div class="validator-content">
+
+                <span class="small-heading">
+                    Validate Your Card
+                </span>
+
+                <h2>
+                    All-in-One Gift Card
+                    Balance Checker
+                </h2>
+
+                <p class="description">
+                    Instantly check your gift card balance
+                    and verify authenticity across all major
+                    brands. Trusted by millions of users
+                    worldwide.
+                </p>
+
+                <div class="features">
+
+                    <div class="feature">
+                        <span class="check">✓</span>
+                        <p>Works with major brands</p>
+                    </div>
+
+                    <div class="feature">
+                        <span class="check">✓</span>
+                        <p>Encrypted & completely private</p>
+                    </div>
+
+                    <div class="feature">
+                        <span class="check">✓</span>
+                        <p>Results in under 5 seconds</p>
+                    </div>
+
+                    <div class="feature">
+                        <span class="check">✓</span>
+                        <p>No account or signup required</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- BOTTOM SECTION -->
+    <section class="bottom-section">
+
+        <span class="bottom-label">
+            Cardvaliditychecker
+        </span>
+
+        <h2>
+            Built to be fast<br>
+            built to be accurate.
+        </h2>
+
+        <p>Built for all major cards.</p>
+
+    </section>
+
+</body>
+</html>
